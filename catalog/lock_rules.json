@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "activityLock": [
+    { "pkg": "net.one97.paytm" },
+    { "pkg": "com.nu.production" },
+    { "pkg": "com.bankid.bus" },
+    { "pkg": "com.transferwise.android" },
+    { "pkg": "com.mipay.wallet" },
+    { "pkg": "com.hihonor.contacts" }
+  ],
+  "autostart": [
+    {
+      "brands": ["honor", "huawei"],
+      "components": [
+        "com.hihonor.systemmanager/com.hihonor.systemmanager.appcontrol.activity.StartupAppControlActivity",
+        "com.hihonor.systemmanager/com.hihonor.systemmanager.startupmgr.ui.StartupNormalAppListActivity",
+        "com.hihonor.systemmanager/com.hihonor.systemmanager.optimize.bootstart.BootStartActivity",
+        "com.huawei.systemmanager/.appcontrol.activity.StartupAppControlActivity",
+        "com.huawei.systemmanager/.startupmgr.ui.StartupNormalAppListActivity",
+        "com.huawei.systemmanager/.optimize.bootstart.BootStartActivity",
+        "com.huawei.systemmanager/.optimize.process.ProtectActivity"
+      ]
+    }
+  ],
+  "inAppPollMs": { "honor": 120, "huawei": 120 }
+}
